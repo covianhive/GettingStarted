@@ -1,2 +1,2 @@
 # GettingStarted
-Covian Hive Technologies offers expertise in biotechnology, education, creativity, and consultation services for those beginning their journey in these fields.
+Covian Hive Technologies offers expertise in technology, education, creativity, and consultation services for those beginning their journey in these fields.
